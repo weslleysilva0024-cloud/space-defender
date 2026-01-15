@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SPACE DEFENDER PRO - TOP EDITION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0a0a20">
+</head>
+<body>
+    <div id="game-wrapper">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-layer">
+            <div class="stats-container">
+                <div class="stat-box">
+                    <div class="stat-label">SCORE</div>
+                    <div id="score-val" class="stat-value">000000</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">VIDAS</div>
+                    <div id="lives-val" class="stat-value">❤❤❤</div>
+                </div>
+            </div>
+            <div id="level-indicator">WAVE: <span id="level-val">01</span></div>
+            <div id="power-ups-container"></div>
+            <div id="combo-display"></div>
+            <div id="boss-health-container"><div id="boss-health-bar"></div></div>
+            <div id="boss-warning" class="boss-warning">⚠ BOSS INCOMING! ⚠</div>
+            <div id="wave-indicator" class="wave-indicator"></div>
+        </div>
+        <div id="controls-layer">
+            <div class="d-pad">
+                <div id="btn-up" class="control-btn">▲</div>
+                <div id="btn-left" class="control-btn">◀</div>
+                <div id="btn-right" class="control-btn">▶</div>
+                <div id="btn-down" class="control-btn">▼</div>
+            </div>
+            <div class="action-area">
+                <div id="btn-special" class="action-btn">LASER<div class="charge-indicator"><div id="special-charge" class="charge-fill" style="width: 100%"></div></div></div>
+                <div id="btn-shoot" class="action-btn">FOGO</div>
+            </div>
+        </div>
+        <div id="menu-screen" class="screen">
+            <h1>SPACE DEFENDER</h1>
+            <div class="subtitle">TOP EDITION</div>
+            <button id="start-btn" class="menu-btn">INICIAR MISSÃO</button>
+            <button id="upgrades-btn" class="menu-btn">UPGRADES</button>
+            <button id="help-btn" class="menu-btn">CONTROLES</button>
+        </div>
+        <div id="game-over-screen" class="screen hidden">
+            <h1>MISSÃO FALHOU</h1>
+            <div id="final-score" class="game-over-score">000000</div>
+            <button id="restart-btn" class="menu-btn">NOVA MISSÃO</button>
+        </div>
+        <div id="upgrades-screen" class="screen hidden">
+            <h2>LABORATÓRIO</h2>
+            <div id="upgrade-points">CRÉDITOS: <span id="points-val">0</span></div>
+            <div id="upgrades-container" class="upgrades-grid"></div>
+            <button id="back-btn" class="menu-btn">VOLTAR</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+    <script>if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js'); }</script>
+</body>
+</html>

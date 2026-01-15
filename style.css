@@ -1,0 +1,14 @@
+:root { --neon-blue: #00f2ff; --neon-pink: #ff007a; --neon-purple: #bc13fe; --neon-green: #39ff14; --neon-orange: #ff9900; --neon-red: #ff0000; }
+* { margin: 0; padding: 0; box-sizing: border-box; user-select: none; }
+body { background: #000; color: white; font-family: sans-serif; overflow: hidden; height: 100vh; display: flex; justify-content: center; align-items: center; }
+#game-wrapper { position: relative; width: 100%; height: 100%; max-width: 500px; background: #000; border: 2px solid var(--neon-blue); }
+canvas { display: block; width: 100%; height: 100%; }
+#ui-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; padding: 20px; z-index: 10; }
+.stats-container { display: flex; justify-content: space-between; }
+.stat-box { background: rgba(0,0,0,0.7); border: 1px solid var(--neon-blue); padding: 10px; border-radius: 8px; }
+.control-btn, .action-btn { pointer-events: auto; }
+#controls-layer { position: absolute; bottom: 30px; width: 100%; display: flex; justify-content: space-between; padding: 20px; z-index: 20; }
+.screen { position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,10,0.9); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 100; }
+.hidden { display: none !important; }
+.menu-btn { background: transparent; border: 2px solid var(--neon-blue); color: var(--neon-blue); padding: 15px 30px; margin: 10px; cursor: pointer; font-weight: bold; border-radius: 25px; }
+.boss-warning { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: red; font-size: 30px; display: none; }
